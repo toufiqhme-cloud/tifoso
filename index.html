@@ -14,7 +14,7 @@ img{max-width:100%}
 .demo-strip{background:#FFF1D6;color:#5C3F00;font:13px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center;padding:8px 16px}
 .demo-strip b{font-weight:700}
 x-connector,x-shape,x-icon{display:none}
-@media (max-width:760px){img[src$="estrela-home-cutout.webp"]{position:static!important;transform:none!important;display:block;width:78%!important;margin:8px auto 0}}
+@media (max-width:760px){img[src$="lfc-cutout.webp"]{position:static!important;transform:none!important;display:block;width:78%!important;margin:8px auto 0}}
 </style>
 <style id="css-home" media="not all">
 body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#fff;-webkit-font-smoothing:antialiased}
@@ -22,7 +22,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 .navlink{text-decoration:none;color:#111}
 .navlink:hover{color:#111;text-decoration:underline;text-underline-offset:6px}
 .pcard{text-decoration:none;color:#111}
-.pcard .alt{opacity:0;transform:scale(1.9);transform-origin:64% 29%;transition:opacity .3s ease}
+.pcard .alt{opacity:0;transition:opacity .3s ease}
 .pcard:hover .alt{opacity:1}
 .pcard:hover .ptitle{text-decoration:underline;text-underline-offset:3px}
 .tile img{transition:transform .5s ease}
@@ -34,7 +34,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 .navlink{text-decoration:none;color:#111}
 .navlink:hover{color:#111;text-decoration:underline;text-underline-offset:6px}
 .pcard{text-decoration:none;color:#111}
-.pcard .alt{opacity:0;transform:scale(1.9);transform-origin:64% 29%;transition:opacity .3s ease}
+.pcard .alt{opacity:0;transition:opacity .3s ease}
 .pcard:hover .alt{opacity:1}
 .pcard:hover .ptitle{text-decoration:underline;text-underline-offset:3px}
 .chk{display:flex;align-items:center;gap:10px;font-size:14px;min-height:32px;cursor:pointer}
@@ -46,7 +46,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 .navlink{text-decoration:none;color:#111}
 .navlink:hover{color:#111;text-decoration:underline;text-underline-offset:6px}
 .pcard{text-decoration:none;color:#111}
-.pcard .alt{opacity:0;transform:scale(1.9);transform-origin:64% 29%;transition:opacity .3s ease}
+.pcard .alt{opacity:0;transition:opacity .3s ease}
 .pcard:hover .alt{opacity:1}
 .pcard:hover .ptitle{text-decoration:underline;text-underline-offset:3px}
 .field{height:48px;border:1px solid #BDBBB6;border-radius:4px;padding:0 14px;font:inherit;font-size:15px;background:#fff;width:100%;box-sizing:border-box}
@@ -92,7 +92,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 
 </head>
 <body>
-<div class="demo-strip" role="note"><b>Design demo.</b> Clubs and products are fictional; no real orders or payments are taken. &nbsp;·&nbsp; <a href="#staff-login" style="color:#5C3F00">Staff area</a> &nbsp;·&nbsp; <a href="#roles" style="color:#5C3F00">Who works where</a></div>
+<div class="demo-strip" role="note"><b>Preview store.</b> No real orders or payments are taken yet. &nbsp;·&nbsp; <a href="#staff-login" style="color:#5C3F00">Staff area</a> &nbsp;·&nbsp; <a href="#roles" style="color:#5C3F00">Who works where</a></div>
 <div id="app"></div>
 <template id="tpl-home" data-title="TIFOSO — Premium football jerseys">
 
@@ -108,7 +108,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <a class="navlink" href="#shop">Clubs</a>
 <a class="navlink" href="#shop">Player Issue</a>
 <a class="navlink" href="#shop">Retro</a>
-<a class="navlink" href="#shop">Goalkeeper</a>
+<a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
 </nav>
 <div style="display: flex; gap: 4px; align-items: center">
@@ -122,11 +122,11 @@ a{color:#111}a:hover{color:#5E5E5E}
 <section style="background: #ECEBE7; overflow: hidden">
 <div style="max-width: 1360px; margin: 0 auto; padding: 32px 32px 48px; position: relative; min-height: 680px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box">
 <div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 13px; position: relative; z-index: 2">
-<span style="font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">Drop 03 — Season 26/27</span>
-<span style="color: #4A4A4A">New home, away &amp; third kits</span>
+<span style="font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">Drop 03 — In stock now</span>
+<span style="color: #4A4A4A">Club, national team and retro jerseys</span>
 </div>
 <div aria-hidden="true" style="font-size: clamp(110px, 21vw, 320px); font-weight: 800; letter-spacing: -0.065em; line-height: 0.8; text-align: center; color: #111111; margin-top: 56px; position: relative; z-index: 0"><br></div>
-<img src="estrela-home-cutout.webp" alt="Estrela Norte 26/27 home jersey, navy with gold trim" style="position: absolute; left: 50%; top: 72px; transform: translateX(-50%); width: min(460px, 62%); height: auto; z-index: 1; filter: drop-shadow(0 28px 36px rgba(0,0,0,0.16))">
+<img src="lfc-cutout.webp" alt="Liverpool black and maroon jersey" style="position: absolute; left: 50%; top: 72px; transform: translateX(-50%); width: min(460px, 62%); height: auto; z-index: 1; filter: drop-shadow(0 28px 36px rgba(0,0,0,0.16))">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; position: relative; z-index: 2; margin-top: 64px">
 <div style="max-width: 440px">
 <h1 style="margin: 0 0 14px; font-size: 44px; line-height: 1.02; letter-spacing: -0.035em; font-weight: 700">The new season starts on your back.</h1>
@@ -137,8 +137,8 @@ a{color:#111}a:hover{color:#5E5E5E}
 </div>
 </div>
 <a href="#product" style="display: flex; gap: 14px; align-items: center; background: #FFFFFF; padding: 12px 18px 12px 12px; border-radius: 14px; text-decoration: none; color: #111111">
-<img src="estrela-home-front.jpg" alt="" style="width: 56px; height: 62px; object-fit: contain; background: #ECEBE7; border-radius: 8px">
-<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5E5E5E">Featured</span><span style="font-size: 14px; font-weight: 600">Estrela Norte 26/27 Home</span><span style="font-size: 13px">From $89</span></span>
+<img src="lfc-front.jpg" alt="" style="width: 56px; height: 62px; object-fit: contain; background: #ECEBE7; border-radius: 8px">
+<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5E5E5E">Featured</span><span style="font-size: 14px; font-weight: 600">Liverpool Black &amp; Maroon</span><span style="font-size: 13px">From $89</span></span>
 </a>
 </div>
 </div>
@@ -162,7 +162,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <sc-for list="{{collections}}" as="c" hint-placeholder-count="4">
 <a class="tile" href="#shop" style="position: relative; display: block; background: #ECEBE7; border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 5; text-decoration: none; color: #111111">
 <img src="{{c.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<span style="position: absolute; left: 20px; right: 20px; bottom: 20px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px">
+<span style="position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; background: rgba(255,255,255,0.95); padding: 14px 14px 14px 16px; border-radius: 6px">
 <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em">{{c.title}}</span><span style="font-size: 13px; color: #4A4A4A">{{c.sub}}</span></span>
 <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 999px; background: #111111; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
 </span>
@@ -221,9 +221,9 @@ a{color:#111}a:hover{color:#5E5E5E}
 </div>
 <div style="display: flex; justify-content: center">
 <div style="position: relative; width: min(440px, 100%); aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden">
-<img src="venturi-home-back.jpg" alt="AC Venturi home jersey, back view, personalised with TIFOSO and number 26" style="position: absolute; inset: 0; width: 100%; height: 100%">
-<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 18%; text-align: center; font-size: clamp(14px, 2vw, 26px); font-weight: 700; letter-spacing: 0.14em; color: #FFFFFF">TIFOSO</span>
-<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 24.5%; text-align: center; font-size: clamp(64px, 9vw, 128px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: #FFFFFF">26</span>
+<img src="lfc-back.jpg" alt="Liverpool jersey, back view, personalised with TIFOSO and number 26" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 19%; text-align: center; font-size: clamp(14px, 2vw, 26px); font-weight: 700; letter-spacing: 0.14em; color: #FFFFFF">TIFOSO</span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 25%; text-align: center; font-size: clamp(64px, 9vw, 128px); font-weight: 700; letter-spacing: -0.04em; line-height: 1; color: #FFFFFF">26</span>
 </div>
 </div>
 </div>
@@ -232,10 +232,10 @@ a{color:#111}a:hover{color:#5E5E5E}
 <section style="max-width: 1360px; margin: 0 auto; padding: 88px 32px 40px">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 28px">
 <div>
-<h2 style="margin: 0; font-size: clamp(56px, 9vw, 128px); line-height: 0.85; letter-spacing: -0.06em; font-weight: 800">RETRO</h2>
-<p style="margin: 12px 0 0; font-size: 16px; color: #3D3D3D">Classic shirts from the seasons fans still talk about.</p>
+<h2 style="margin: 0; font-size: clamp(56px, 9vw, 128px); line-height: 0.85; letter-spacing: -0.06em; font-weight: 800">NATIONS</h2>
+<p style="margin: 12px 0 0; font-size: 16px; color: #3D3D3D">Wear your country: Bangladesh and Argentina shirts, new and retro.</p>
 </div>
-<a href="#shop" style="font-size: 14px; font-weight: 600">Shop retro</a>
+<a href="#shop" style="font-size: 14px; font-weight: 600">Shop national teams</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 32px 16px">
 <sc-for list="{{retro}}" as="p" hint-placeholder-count="4">
@@ -243,7 +243,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <span style="position: relative; display: block; background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; overflow: hidden">
 <img src="{{p.front}}" alt="{{p.title}}, front" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
 <img class="alt" src="{{p.back}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #ECEBE7">
-<span style="position: absolute; top: 12px; left: 12px; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 8px; border-radius: 3px">Retro</span>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 8px; border-radius: 3px">{{p.tag}}</span>
 </span>
 <span style="display: flex; flex-direction: column; gap: 4px">
 <span class="ptitle" style="font-size: 15px; font-weight: 600; line-height: 1.3">{{p.title}}</span>
@@ -273,7 +273,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <span style="font-weight: 800; font-size: 32px; letter-spacing: -0.045em">TIFOSO</span>
 <span style="font-size: 14px; color: #5E5E5E; line-height: 1.5; max-width: 240px">Premium football jerseys, shipped worldwide.</span>
 </div>
-<nav aria-label="Shop" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Shop</b><a class="navlink" href="#shop">New season</a><a class="navlink" href="#shop">Player issue</a><a class="navlink" href="#shop">Retro</a><a class="navlink" href="#shop">Goalkeeper</a><a class="navlink" href="#shop">Gift cards</a></nav>
+<nav aria-label="Shop" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Shop</b><a class="navlink" href="#shop">New season</a><a class="navlink" href="#shop">Player issue</a><a class="navlink" href="#shop">Retro</a><a class="navlink" href="#shop">National teams</a><a class="navlink" href="#shop">Gift cards</a></nav>
 <nav aria-label="Help" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Help</b><a class="navlink" href="#">Size guide</a><a class="navlink" href="#">Shipping</a><a class="navlink" href="#">Returns</a><a class="navlink" href="#">Track your order</a><a class="navlink" href="#">FAQ</a></nav>
 <nav aria-label="Company" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Company</b><a class="navlink" href="#">About TIFOSO</a><a class="navlink" href="#">Authenticity guarantee</a><a class="navlink" href="#">Contact</a><a class="navlink" href="#">Instagram</a></nav>
 </div>
@@ -301,7 +301,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <a class="navlink" href="#shop">Clubs</a>
 <a class="navlink" href="#shop">Player Issue</a>
 <a class="navlink" href="#shop">Retro</a>
-<a class="navlink" href="#shop">Goalkeeper</a>
+<a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
 </nav>
 <div style="display: flex; gap: 4px; align-items: center">
@@ -433,7 +433,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <a class="navlink" href="#shop">Clubs</a>
 <a class="navlink" href="#shop">Player Issue</a>
 <a class="navlink" href="#shop">Retro</a>
-<a class="navlink" href="#shop">Goalkeeper</a>
+<a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
 </nav>
 <div style="display: flex; gap: 4px; align-items: center">
@@ -445,7 +445,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 </header>
 
 <main style="max-width: 1360px; margin: 0 auto; padding: 24px 32px 80px">
-<nav aria-label="Breadcrumb" style="font-size: 13px; color: #5E5E5E; display: flex; gap: 8px; flex-wrap: wrap"><a href="#home" style="color: #5E5E5E">Home</a><span aria-hidden="true">/</span><a href="#shop" style="color: #5E5E5E">New season</a><span aria-hidden="true">/</span><span>Estrela Norte 26/27 Home Jersey</span></nav>
+<nav aria-label="Breadcrumb" style="font-size: 13px; color: #5E5E5E; display: flex; gap: 8px; flex-wrap: wrap"><a href="#home" style="color: #5E5E5E">Home</a><span aria-hidden="true">/</span><a href="#shop" style="color: #5E5E5E">New season</a><span aria-hidden="true">/</span><span>Liverpool Black &amp; Maroon Jersey</span></nav>
 
 <div style="display: flex; flex-wrap: wrap; gap: 56px; margin-top: 24px; align-items: flex-start">
 
@@ -456,12 +456,12 @@ a{color:#111}a:hover{color:#5E5E5E}
 </sc-for>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center">
-<span style="position: absolute; top: 16px; left: 16px; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; z-index: 2">{{badge}}</span>
+<span style="position: absolute; top: 16px; left: 16px; background: #FFFFFF; z-index: 3; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 9px; border-radius: 3px; z-index: 2">{{badge}}</span>
 <div style="position: relative; width: 100%; aspect-ratio: 4 / 5; container-type: inline-size">
 <img src="{{mainImg}}" alt="{{mainAlt}}" style="{{mainImgStyle}}">
 <sc-if value="{{showPrint}}" hint-placeholder-val="{{ false }}">
-<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 19%; text-align: center; font-size: 6.6cqw; font-weight: 700; letter-spacing: 0.12em; color: #F2B53A; line-height: 1; white-space: nowrap">{{printName}}</span>
-<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 26%; text-align: center; font-size: 30cqw; font-weight: 700; letter-spacing: -0.04em; color: #F2B53A; line-height: 1">{{printNumber}}</span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 20%; text-align: center; font-size: 5.6cqw; font-weight: 700; letter-spacing: 0.12em; color: #F4F4F4; line-height: 1; white-space: nowrap">{{printName}}</span>
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 26%; text-align: center; font-size: 25cqw; font-weight: 700; letter-spacing: -0.04em; color: #F4F4F4; line-height: 1">{{printNumber}}</span>
 </sc-if>
 </div>
 <sc-if value="{{showPrint}}" hint-placeholder-val="{{ false }}">
@@ -472,8 +472,8 @@ a{color:#111}a:hover{color:#5E5E5E}
 
 <section aria-label="Product details" style="flex: 1 1 380px; max-width: 520px; display: flex; flex-direction: column; gap: 24px">
 <div>
-<p style="margin: 0 0 10px; font-size: 13px; color: #5E5E5E">Estrela Norte · Season 26/27 · Home</p>
-<h1 style="margin: 0 0 12px; font-size: 34px; line-height: 1.08; letter-spacing: -0.03em; font-weight: 700">Estrela Norte 26/27 Home Jersey</h1>
+<p style="margin: 0 0 10px; font-size: 13px; color: #5E5E5E">Liverpool · Special edition</p>
+<h1 style="margin: 0 0 12px; font-size: 34px; line-height: 1.08; letter-spacing: -0.03em; font-weight: 700">Liverpool Black &amp; Maroon Jersey</h1>
 <p style="margin: 0; font-size: 22px; font-weight: 600">{{priceLabel}}</p>
 <p style="margin: 6px 0 0; font-size: 13px; color: #5E5E5E">Taxes included. Duties calculated at checkout.</p>
 </div>
@@ -585,9 +585,9 @@ a{color:#111}a:hover{color:#5E5E5E}
 <button type="button" onClick="{{closeBag}}" aria-label="Close" style="width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <div style="padding: 24px; display: flex; gap: 16px; border-bottom: 1px solid #E4E2DD">
-<img src="estrela-home-front.jpg" alt="" style="width: 96px; height: 116px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 8px; box-sizing: border-box">
+<img src="lfc-front.jpg" alt="" style="width: 96px; height: 116px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 8px; box-sizing: border-box">
 <div style="flex: 1; display: flex; flex-direction: column; gap: 4px; font-size: 14px">
-<b style="font-size: 15px">Estrela Norte 26/27 Home Jersey</b>
+<b style="font-size: 15px">Liverpool Black &amp; Maroon Jersey</b>
 <span style="color: #4A4A4A">{{bagVersion}} · Size {{size}}</span>
 <span style="color: #4A4A4A">{{bagPrint}}</span>
 <span style="font-weight: 600; margin-top: 6px">{{bagTotal}}</span>
@@ -720,13 +720,13 @@ a{color:#111}a:hover{color:#5E5E5E}
 <aside aria-label="Order summary" style="flex: 1 1 340px; max-width: 440px; background: #F7F6F3; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: 20px; letter-spacing: -0.02em">Order summary</h2>
 <div style="display: flex; gap: 14px">
-<span style="position: relative; flex: none"><img src="estrela-home-front.jpg" alt="" style="width: 76px; height: 92px; object-fit: contain; background: #FFFFFF; border-radius: 4px; padding: 6px; box-sizing: border-box"><span style="position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 12px; display: flex; align-items: center; justify-content: center">1</span></span>
-<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Estrela Norte 26/27 Home Jersey</b><span style="color: #4A4A4A">Player Issue · Size M</span><span style="color: #4A4A4A">Print: SILVA 9 (+$15)</span></div>
+<span style="position: relative; flex: none"><img src="lfc-front.jpg" alt="" style="width: 76px; height: 92px; object-fit: contain; background: #FFFFFF; border-radius: 4px; padding: 6px; box-sizing: border-box"><span style="position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 12px; display: flex; align-items: center; justify-content: center">1</span></span>
+<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Liverpool Black &amp; Maroon Jersey</b><span style="color: #4A4A4A">Player Issue · Size M</span><span style="color: #4A4A4A">Print: SILVA 9 (+$15)</span></div>
 <b style="font-size: 14px">$144</b>
 </div>
 <div style="display: flex; gap: 14px">
-<span style="position: relative; flex: none"><img src="brava-1994-front.jpg" alt="" style="width: 76px; height: 92px; object-fit: contain; background: #FFFFFF; border-radius: 4px; padding: 6px; box-sizing: border-box"><span style="position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 12px; display: flex; align-items: center; justify-content: center">1</span></span>
-<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Union Brava 1994 Home Jersey</b><span style="color: #4A4A4A">Retro · Size L</span></div>
+<span style="position: relative; flex: none"><img src="arg14-front.jpg" alt="" style="width: 76px; height: 92px; object-fit: contain; background: #FFFFFF; border-radius: 4px; padding: 6px; box-sizing: border-box"><span style="position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 12px; display: flex; align-items: center; justify-content: center">1</span></span>
+<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Argentina 2014 World Cup Home Jersey</b><span style="color: #4A4A4A">Retro · Size L</span></div>
 <b style="font-size: 14px">$75</b>
 </div>
 <div style="display: flex; gap: 8px">
@@ -765,7 +765,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <a class="navlink" href="#shop">Clubs</a>
 <a class="navlink" href="#shop">Player Issue</a>
 <a class="navlink" href="#shop">Retro</a>
-<a class="navlink" href="#shop">Goalkeeper</a>
+<a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
 </nav>
 <div style="display: flex; gap: 4px; align-items: center">
@@ -814,8 +814,8 @@ a{color:#111}a:hover{color:#5E5E5E}
 <li style="color: #5E5E5E"><span style="display: block; height: 4px; border-radius: 2px; background: #E4E2DD; margin-bottom: 10px"></span>Delivered</li>
 </ol>
 <div style="display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap">
-<img src="estrela-home-front.jpg" alt="Estrela Norte 26/27 Home Jersey" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
-<img src="brava-1994-front.jpg" alt="Union Brava 1994 Home Jersey" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
+<img src="lfc-front.jpg" alt="Liverpool Black &amp; Maroon Jersey" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
+<img src="arg14-front.jpg" alt="Argentina 2014 World Cup Home Jersey" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
@@ -834,13 +834,13 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div style="display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0 0 8px; font-size: 26px; letter-spacing: -0.03em">Orders</h2>
 <div style="border: 1px solid #E4E2DD; border-radius: 6px; padding: 22px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap">
-<img src="estrela-home-front.jpg" alt="" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
+<img src="lfc-front.jpg" alt="" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
 <div style="flex: 1 1 240px; font-size: 14px; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">TF-10482 · 2 items</b><span style="color: #4A4A4A">Placed 21 Nov 2026 · $219.00</span></div>
 <span style="font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px; background: #E6EEF9; color: #123F7A">Shipped</span>
 <a href="#" style="font-size: 14px; font-weight: 600">Track</a>
 </div>
 <div style="border: 1px solid #E4E2DD; border-radius: 6px; padding: 22px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap">
-<img src="halden-home-front.jpg" alt="" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
+<img src="bd-home-front.jpg" alt="" style="width: 72px; height: 86px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 6px; box-sizing: border-box">
 <div style="flex: 1 1 240px; font-size: 14px; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">TF-10217 · 1 item</b><span style="color: #4A4A4A">Placed 3 Oct 2026 · $89.00</span></div>
 <span style="font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 999px; background: #E5F2E9; color: #1C5B33">Delivered</span>
 <button type="button" onClick="{{goReturns}}" style="border: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 600; text-decoration: underline; cursor: pointer">Return</button>
@@ -860,8 +860,8 @@ a{color:#111}a:hover{color:#5E5E5E}
 <sc-if value="{{returnForm}}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; flex-direction: column; gap: 16px">
 <div style="border: 1px solid #E4E2DD; border-radius: 6px; padding: 18px; display: flex; gap: 16px; align-items: center">
-<img src="halden-home-front.jpg" alt="" style="width: 60px; height: 72px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 5px; box-sizing: border-box">
-<div style="font-size: 14px"><b>FC Halden 26/27 Home Jersey</b><br><span style="color: #4A4A4A">Fan · Size L · Order TF-10217</span></div>
+<img src="bd-home-front.jpg" alt="" style="width: 60px; height: 72px; object-fit: contain; background: #ECEBE7; border-radius: 4px; padding: 5px; box-sizing: border-box">
+<div style="font-size: 14px"><b>Bangladesh Home Jersey</b><br><span style="color: #4A4A4A">Fan · Size L · Order TF-10217</span></div>
 </div>
 <label class="lbl">Reason
 <select class="field">
@@ -890,9 +890,9 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div>
 <h2 style="margin: 0 0 24px; font-size: 26px; letter-spacing: -0.03em">Wishlist</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px 16px">
-<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="venturi-home-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">AC Venturi 26/27 Home Jersey</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">From $89 · Size M in stock</span></a>
-<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="venturi-1998-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">AC Venturi 1998 Away Jersey</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">$75 · Low stock</span></a>
-<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="alvor-gk-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">Sporting Alvor 26/27 Goalkeeper</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">From $85</span></a>
+<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="fcb-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">FC Barcelona Home Jersey</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">From $89 · Size M in stock</span></a>
+<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="arg-sky-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">Argentina × Messi Sky Blue Edition</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">$75 · Low stock</span></a>
+<a href="#product" style="text-decoration: none; color: #111111; display: flex; flex-direction: column; gap: 10px"><span style="background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center"><img src="arg-green-front.jpg" alt="" style="width: 80%; height: 80%; object-fit: contain"></span><b style="font-size: 14px">Argentina × Messi Green Edition</b><span style="font-size: 14px; color: #4A4A4A; margin-top: -6px">From $85</span></a>
 </div>
 </div>
 </sc-if>
@@ -1148,7 +1148,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap; border: 1px solid #E4E2DD; border-radius: 6px; padding: 16px">
 <div style="flex: 1 1 320px; font-size: 14px; display: flex; flex-direction: column; gap: 4px">
 <b style="font-size: 15px">RF-118 · $89.00 to Sadia R. (bKash)</b>
-<span style="color: #4A4A4A">Order TF-10391 · FC Halden 26/27 Home · reason: arrived damaged</span>
+<span style="color: #4A4A4A">Order TF-10391 · Bangladesh Home · reason: arrived damaged</span>
 <span style="color: #4A4A4A">Requested by Tania K. (Moderator) · 22 Nov, 10:14</span>
 </div>
 <span style="{{refundStatusStyle}}">{{refundStatus}}</span>
@@ -1327,22 +1327,22 @@ class Component extends DCLogic {
     const B = (id) => '/_blob/' + id;
     return {
       collections: [
-        { title: 'New Season 26/27', sub: 'Home, away & third kits', img: "venturi-home-front.jpg" },
-        { title: 'Player Issue', sub: 'The exact on-pitch build', img: "pradera-home-front.jpg" },
-        { title: 'Retro Classics', sub: 'Shirts from the archive', img: "brava-1994-front.jpg" },
-        { title: 'Goalkeeper', sub: 'Number ones only', img: "alvor-gk-front.jpg" }
+        { title: 'New Arrivals', sub: 'Club kits in stock now', img: 'lfc-front.jpg' },
+        { title: 'Top Clubs', sub: 'Barcelona, Real Madrid, Man United and more', img: 'fcb-front.jpg' },
+        { title: 'National Teams', sub: 'Argentina and Bangladesh', img: 'bd-home-front.jpg' },
+        { title: 'Retro', sub: 'AC Milan 2006/07, Argentina 2014', img: 'acm06-front.jpg' }
       ],
       arrivals: [
-        { title: 'Estrela Norte 26/27 Home Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: "estrela-home-front.jpg", back: "estrela-home-front.jpg" },
-        { title: 'AC Venturi 26/27 Home Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: "venturi-home-front.jpg", back: "venturi-home-front.jpg" },
-        { title: 'Union Brava 26/27 Away Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: "brava-away-front.jpg", back: "brava-away-front.jpg" },
-        { title: 'Dynamo Kestrel 26/27 Home Jersey', price: 'Fan $89 · Player Issue $129', tag: 'Just in', front: "kestrel-home-front.jpg", back: "kestrel-home-front.jpg" }
+        { title: 'Liverpool Black & Maroon Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'lfc-front.jpg', back: 'lfc-back.jpg' },
+        { title: 'Real Madrid Teal Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'rm-teal-front.jpg', back: 'rm-teal-detail.jpg' },
+        { title: 'Paris Saint-Germain Home Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'psg-front.jpg', back: 'psg-front.jpg' },
+        { title: 'Arsenal Navy Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'afc-front.jpg', back: 'afc-front.jpg' }
       ],
       retro: [
-        { title: 'Union Brava 1994 Home Jersey', price: '$75', front: "brava-1994-front.jpg", back: "brava-1994-front.jpg" },
-        { title: 'AC Venturi 1998 Away Jersey', price: '$75', front: "venturi-1998-front.jpg", back: "venturi-1998-front.jpg" },
-        { title: 'Dynamo Kestrel 1986 Home Jersey', price: '$75', front: "kestrel-1986-front.jpg", back: "kestrel-1986-front.jpg" },
-        { title: 'Estrela Norte 1990 Home Jersey', price: '$75', front: "estrela-1990-front.jpg", back: "estrela-1990-front.jpg" }
+        { title: 'Bangladesh Home Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Issue $129', front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg' },
+        { title: 'Bangladesh Away Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Issue $129', front: 'bd-away-front.jpg', back: 'bd-away-detail.jpg' },
+        { title: 'Argentina 2014 World Cup Home Jersey', tag: 'Retro', price: '$75', front: 'arg14-front.jpg', back: 'arg14-back.jpg' },
+        { title: 'Argentina × Messi Sky Blue Edition', tag: 'Argentina', price: 'Fan $89 · Player Issue $129', front: 'arg-sky-front.jpg', back: 'arg-sky-back.jpg' }
       ]
     };
   }
@@ -1360,28 +1360,31 @@ class Component extends DCLogic {
     const B = (id) => '/_blob/' + id;
     const s = this.state;
     const all = [
-      { club: 'Estrela Norte', kit: 'Home', season: '26/27', retro: false, front: "estrela-home-front.jpg", back: "estrela-home-front.jpg", order: 1 },
-      { club: 'AC Venturi', kit: 'Home', season: '26/27', retro: false, front: "venturi-home-front.jpg", back: "venturi-home-front.jpg", order: 2 },
-      { club: 'Union Brava', kit: 'Away', season: '26/27', retro: false, front: "brava-away-front.jpg", back: "brava-away-front.jpg", order: 3 },
-      { club: 'Dynamo Kestrel', kit: 'Home', season: '26/27', retro: false, front: "kestrel-home-front.jpg", back: "kestrel-home-front.jpg", order: 4 },
-      { club: 'Sporting Alvor', kit: 'Home', season: '26/27', retro: false, front: "alvor-home-front.jpg", back: "alvor-home-front.jpg", order: 5 },
-      { club: 'FC Halden', kit: 'Home', season: '26/27', retro: false, front: "halden-home-front.jpg", back: "halden-home-front.jpg", order: 6 },
-      { club: 'Olympique Calanque', kit: 'Third', season: '26/27', retro: false, front: "calanque-third-front.jpg", back: "calanque-third-front.jpg", order: 7 },
-      { club: 'Atlético Pradera', kit: 'Home', season: '26/27', retro: false, front: "pradera-home-front.jpg", back: "pradera-home-front.jpg", order: 8 },
-      { club: 'Estrela Norte', kit: 'Away', season: '26/27', retro: false, front: "estrela-away-front.jpg", back: "estrela-away-front.jpg", order: 9 },
-      { club: 'FC Halden', kit: 'Away', season: '26/27', retro: false, front: "halden-away-front.jpg", back: "halden-away-front.jpg", order: 10 },
-      { club: 'Sporting Alvor', kit: 'Goalkeeper', season: '26/27', retro: false, front: "alvor-gk-front.jpg", back: "alvor-gk-front.jpg", order: 11 },
-      { club: 'Union Brava', kit: 'Home', season: '1994', retro: true, front: "brava-1994-front.jpg", back: "brava-1994-front.jpg", order: 12 },
-      { club: 'AC Venturi', kit: 'Away', season: '1998', retro: true, front: "venturi-1998-front.jpg", back: "venturi-1998-front.jpg", order: 13 },
-      { club: 'Dynamo Kestrel', kit: 'Home', season: '1986', retro: true, front: "kestrel-1986-front.jpg", back: "kestrel-1986-front.jpg", order: 14 },
-      { club: 'Estrela Norte', kit: 'Home', season: '1990', retro: true, front: "estrela-1990-front.jpg", back: "estrela-1990-front.jpg", order: 15 }
+      { title: 'Liverpool Black & Maroon Jersey', club: 'Liverpool', kit: 'Special edition', retro: false, front: 'lfc-front.jpg', back: 'lfc-back.jpg', order: 1 },
+      { title: 'Real Madrid Teal Jersey', club: 'Real Madrid', kit: 'Special edition', retro: false, front: 'rm-teal-front.jpg', back: 'rm-teal-detail.jpg', order: 2 },
+      { title: 'Paris Saint-Germain Home Jersey', club: 'Paris Saint-Germain', kit: 'Home', retro: false, front: 'psg-front.jpg', back: 'psg-front.jpg', order: 3 },
+      { title: 'Arsenal Navy Jersey', club: 'Arsenal', kit: 'Special edition', retro: false, front: 'afc-front.jpg', back: 'afc-front.jpg', order: 4 },
+      { title: 'FC Barcelona Home Jersey', club: 'FC Barcelona', kit: 'Home', retro: false, front: 'fcb-front.jpg', back: 'fcb-back.jpg', order: 5 },
+      { title: 'FC Barcelona Black & Purple Edition', club: 'FC Barcelona', kit: 'Special edition', retro: false, front: 'fcb-purple-front.jpg', back: 'fcb-purple-detail.jpg', order: 6 },
+      { title: 'Real Madrid Home Jersey', club: 'Real Madrid', kit: 'Home', retro: false, front: 'rm-home-front.jpg', back: 'rm-home-detail.jpg', order: 7 },
+      { title: 'Manchester United Home Jersey', club: 'Manchester United', kit: 'Home', retro: false, front: 'mu-home-front.jpg', back: 'mu-home-front.jpg', order: 8 },
+      { title: 'Manchester United Blue Jersey', club: 'Manchester United', kit: 'Special edition', retro: false, front: 'mu-blue-front.jpg', back: 'mu-blue-front.jpg', order: 9 },
+      { title: 'Manchester City Home Jersey', club: 'Manchester City', kit: 'Home', retro: false, front: 'mcfc-front.jpg', back: 'mcfc-front.jpg', order: 10 },
+      { title: 'FC Bayern München Home Jersey', club: 'FC Bayern München', kit: 'Home', retro: false, front: 'fcbayern-front.jpg', back: 'fcbayern-front.jpg', order: 11 },
+      { title: 'Argentina × Messi Sky Blue Edition', club: 'Argentina', kit: 'Special edition', retro: false, front: 'arg-sky-front.jpg', back: 'arg-sky-back.jpg', order: 12 },
+      { title: 'Argentina × Messi Green Edition', club: 'Argentina', kit: 'Special edition', retro: false, front: 'arg-green-front.jpg', back: 'arg-green-back.jpg', order: 13 },
+      { title: 'Bangladesh Home Jersey', club: 'Bangladesh', kit: 'Home', retro: false, front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg', order: 14 },
+      { title: 'Bangladesh Away Jersey', club: 'Bangladesh', kit: 'Away', retro: false, front: 'bd-away-front.jpg', back: 'bd-away-detail.jpg', order: 15 },
+      { title: 'AC Milan 2007 Athens Final Away Jersey', club: 'AC Milan', kit: 'Away', retro: true, front: 'acm07-away-front.jpg', back: 'acm07-away-back.jpg', order: 16 },
+      { title: 'AC Milan 2006/07 Home Jersey', club: 'AC Milan', kit: 'Home', retro: true, front: 'acm06-front.jpg', back: 'acm06-front.jpg', order: 17 },
+      { title: 'Argentina 2014 World Cup Home Jersey', club: 'Argentina', kit: 'Home', retro: true, front: 'arg14-front.jpg', back: 'arg14-back.jpg', order: 18 }
     ];
     const player = s.version === 'player';
     const priced = all.map((p) => {
-      const price = p.retro ? 75 : (p.kit === 'Goalkeeper' ? (player ? 119 : 85) : (player ? 129 : 89));
-      const coll = p.retro ? 'Retro classics' : 'New season 26/27';
+      const price = p.retro ? 75 : (player ? 129 : 89);
+      const coll = p.retro ? 'Retro' : (p.club === 'Argentina' || p.club === 'Bangladesh' ? 'National teams' : 'Clubs');
       return { ...p, price, coll,
-        title: p.club + ' ' + p.season + ' ' + p.kit + ' Jersey',
+        title: p.title,
         tag: p.retro ? 'Retro' : (p.order <= 4 ? 'New' : p.kit),
         version: p.retro ? 'Classic fit' : (player ? 'Player Issue · Slim fit' : 'Fan · Regular fit'),
         priceLabel: '$' + price };
@@ -1405,14 +1408,14 @@ class Component extends DCLogic {
     const chips = [];
     ['coll', 'kit', 'club', 'size'].forEach((k) => s[k].forEach((v) => chips.push({ label: k === 'size' ? 'Size ' + v : v, remove: toggleIn(k, v) })));
     const seg = (on) => 'height: 36px; padding: 0 16px; border: 0; border-radius: 999px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; ' + (on ? 'background: #111111; color: #FFFFFF' : 'background: transparent; color: #111111');
-    const clubs = ['AC Venturi', 'Atlético Pradera', 'Dynamo Kestrel', 'Estrela Norte', 'FC Halden', 'Olympique Calanque', 'Sporting Alvor', 'Union Brava'];
+    const clubs = ['AC Milan', 'Argentina', 'Arsenal', 'Bangladesh', 'FC Barcelona', 'FC Bayern München', 'Liverpool', 'Manchester City', 'Manchester United', 'Paris Saint-Germain', 'Real Madrid'];
     return {
       items,
       isEmpty: items.length === 0,
       countLabel: items.length + (items.length === 1 ? ' jersey' : ' jerseys'),
       shownLabel: 'Showing ' + items.length + ' of ' + items.length,
-      collections: facet('coll', ['New season 26/27', 'Retro classics'], 'coll'),
-      kits: facet('kit', ['Home', 'Away', 'Third', 'Goalkeeper'], 'kit'),
+      collections: facet('coll', ['Clubs', 'National teams', 'Retro'], 'coll'),
+      kits: facet('kit', ['Home', 'Away', 'Special edition'], 'kit'),
       clubs: facet('club', clubs, 'club'),
       sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'].map((z) => {
         const on = s.size.includes(z);
@@ -1437,24 +1440,25 @@ PAGE_CODE["product"] = function (DCLogic) {
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { view: 'front', version: 'fan', size: null, personalise: false, name: 'SILVA', number: '9', open: 'fit', bagOpen: false, inBag: 0, sizeError: false };
+    this.state = { view: 'front', version: 'fan', size: null, personalise: false, name: 'SALAH', number: '11', open: 'fit', bagOpen: false, inBag: 0, sizeError: false };
   }
   renderVals() {
     const B = (id) => '/_blob/' + id;
     const s = this.state;
-    const FRONT = "estrela-home-front.jpg";
-    const BACK = "estrela-home-front.jpg";
-    const BLANK = "estrela-home-back.jpg";
+    const FRONT = 'lfc-front.jpg';
+    const BACK = 'lfc-back.jpg';
+    const BLANK = 'lfc-back.jpg';
+    const DETAIL = 'lfc-detail.jpg';
     const player = s.version === 'player';
     const base = player ? 129 : 89;
     const total = base + (s.personalise ? 15 : 0);
     const showPrint = s.personalise && s.view !== 'front' && s.view !== 'detail';
-    const imgFor = { front: FRONT, back: s.personalise ? BLANK : BACK, detail: FRONT };
-    const fill = 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; ';
+    const imgFor = { front: FRONT, back: s.personalise ? BLANK : BACK, detail: DETAIL };
+    const fill = 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; ';
     const views = [
-      { id: 'front', label: 'Front view', img: FRONT, imgStyle: 'width: 100%; height: 100%; object-fit: contain' },
-      { id: 'back', label: 'Back view', img: BACK, imgStyle: 'width: 100%; height: 100%; object-fit: contain' },
-      { id: 'detail', label: 'Crest detail', img: FRONT, imgStyle: 'width: 100%; height: 100%; object-fit: contain; transform: scale(2.4); transform-origin: 64% 29%' }
+      { id: 'front', label: 'Front view', img: FRONT, imgStyle: 'width: 100%; height: 100%; object-fit: cover' },
+      { id: 'back', label: 'Back view', img: BACK, imgStyle: 'width: 100%; height: 100%; object-fit: cover' },
+      { id: 'detail', label: 'Crest detail', img: DETAIL, imgStyle: 'width: 100%; height: 100%; object-fit: cover' }
     ];
     const sizeList = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
     const acc = [
@@ -1465,12 +1469,12 @@ class Component extends DCLogic {
       { id: 'ship', title: 'Delivery & returns', body: 'Free tracked shipping on orders over $150. Standard delivery takes 5–9 business days worldwide.\nNot right? Return unworn, non-personalised items within 30 days.' }
     ];
     return {
-      badge: player ? 'Player Issue' : 'New season',
+      badge: player ? 'Player Issue' : 'New in',
       thumbs: views.map((v) => ({ ...v, on: s.view === v.id, pick: () => this.setState({ view: v.id }),
         style: 'width: 84px; height: 92px; padding: 6px; background: #ECEBE7; border-radius: 4px; cursor: pointer; overflow: hidden; box-sizing: border-box; border: ' + (s.view === v.id ? '2px solid #111111' : '2px solid transparent') })),
       mainImg: imgFor[s.view],
-      mainAlt: s.view === 'front' ? 'Estrela Norte 26/27 home jersey, front: navy with gold collar and cuffs' : (s.view === 'back' ? 'Back view' : 'Close-up of the crest'),
-      mainImgStyle: fill + (s.view === 'detail' ? 'transform: scale(2.4); transform-origin: 64% 29%' : ''),
+      mainAlt: s.view === 'front' ? 'Liverpool black and maroon jersey, front' : (s.view === 'back' ? 'Back view' : 'Close-up of the crest'),
+      mainImgStyle: fill + '',
       showPrint,
       printName: (s.name || '').toUpperCase(),
       printNumber: s.number,
@@ -1502,10 +1506,10 @@ class Component extends DCLogic {
       addToBag: () => s.size ? this.setState({ bagOpen: true, inBag: s.inBag + 1, sizeError: false }) : this.setState({ sizeError: true }),
       accordions: acc.map((a) => ({ ...a, open: s.open === a.id, icon: s.open === a.id ? '−' : '+', toggle: () => this.setState({ open: s.open === a.id ? null : a.id }) })),
       related: [
-        { title: 'Estrela Norte 26/27 Away Jersey', price: 'From $89', front: "estrela-away-front.jpg", back: "estrela-away-front.jpg" },
-        { title: 'Estrela Norte 1990 Home Jersey', price: '$75', front: "estrela-1990-front.jpg", back: "estrela-1990-front.jpg" },
-        { title: 'FC Halden 26/27 Home Jersey', price: 'From $89', front: "halden-home-front.jpg", back: "halden-home-front.jpg" },
-        { title: 'Atlético Pradera 26/27 Home Jersey', price: 'From $89', front: "pradera-home-front.jpg", back: "pradera-home-front.jpg" }
+        { title: 'Real Madrid Home Jersey', price: 'From $89', front: 'rm-home-front.jpg', back: 'rm-home-detail.jpg' },
+        { title: 'FC Barcelona Home Jersey', price: 'From $89', front: 'fcb-front.jpg', back: 'fcb-back.jpg' },
+        { title: 'Bangladesh Home Jersey', price: 'From $89', front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg' },
+        { title: 'AC Milan 2007 Athens Final Away Jersey', price: '$75', front: 'acm07-away-front.jpg', back: 'acm07-away-back.jpg' }
       ],
       bagOpen: s.bagOpen,
       openBag: () => this.setState({ bagOpen: true }),
@@ -1667,9 +1671,9 @@ class Component extends DCLogic {
     };
     const KPI_BY_ROLE = { admin: ['revenue', 'toShip', 'reviews', 'refunds'], moderator: ['toShip', 'reviews'], accountant: ['revenue', 'refunds', 'net'], auditor: ['revenue', 'refunds', 'log', 'lowStock'] };
     const reviewsData = [
-      { id: 'r1', product: 'Estrela Norte 26/27 Home', author: 'Lena S.', title: 'Fits true to size', body: 'Ordered M in the Fan version. Fit is relaxed and the embroidery is clean.', flagged: false },
-      { id: 'r2', product: 'AC Venturi 26/27 Home', author: 'Omar F.', title: 'Player Issue runs small', body: 'Size up if you are between sizes. Fabric is very light.', flagged: false },
-      { id: 'r3', product: 'Union Brava 1994 Home', author: 'anon_buyer', title: 'Cheaper elsewhere', body: 'Get it cheaper at [external link removed].', flagged: true }
+      { id: 'r1', product: 'Liverpool Black &amp; Maroon', author: 'Lena S.', title: 'Fits true to size', body: 'Ordered M in the Fan version. Fit is relaxed and the embroidery is clean.', flagged: false },
+      { id: 'r2', product: 'FC Barcelona Home', author: 'Omar F.', title: 'Player Issue runs small', body: 'Size up if you are between sizes. Fabric is very light.', flagged: false },
+      { id: 'r3', product: 'Argentina 2014 Home', author: 'anon_buyer', title: 'Cheaper elsewhere', body: 'Get it cheaper at [external link removed].', flagged: true }
     ];
     const canModerate = isAdmin || s.role === 'moderator';
     const RSTYLE = { Pending: pill('#FFF1D6', '#6B4A00'), Approved: pill('#E5F2E9', '#1C5B33'), Hidden: pill('#EEEDEA', '#3D3D3D') };
@@ -1678,7 +1682,7 @@ class Component extends DCLogic {
     const baseLog = [
       { time: '22 Nov, 10:14', who: 'Tania K.', role: 'Moderator', action: 'Requested refund', record: 'RF-118 · TF-10391' },
       { time: '22 Nov, 09:58', who: 'Tania K.', role: 'Moderator', action: 'Marked order as shipped', record: 'TF-10479' },
-      { time: '22 Nov, 09:30', who: 'Owner (you)', role: 'Admin', action: 'Changed price $85 → $89', record: 'FC Halden 26/27 Home (Fan)' },
+      { time: '22 Nov, 09:30', who: 'Owner (you)', role: 'Admin', action: 'Changed price $85 → $89', record: 'Bangladesh Home (Fan)' },
       { time: '22 Nov, 09:02', who: 'Rafiq M.', role: 'Accountant', action: 'Exported payments report', record: 'Nov 15–21' },
       { time: '21 Nov, 21:47', who: 'Nusrat J.', role: 'Auditor', action: 'Signed in (2FA)', record: '—' },
       { time: '21 Nov, 18:20', who: 'Owner (you)', role: 'Admin', action: 'Changed role Viewer → Moderator', record: 'Tania K.' }
@@ -1702,11 +1706,11 @@ class Component extends DCLogic {
       orders,
       canEditOrders, viewOnlyOrders: !canEditOrders,
       products: [
-        { name: 'Estrela Norte 26/27 Home', img: "estrela-home-front.jpg", price: '$89 / $129', stock: '64', stockStyle: 'font-weight: 600', status: 'Live' },
-        { name: 'AC Venturi 26/27 Home', img: "venturi-home-front.jpg", price: '$89 / $129', stock: '41', stockStyle: 'font-weight: 600', status: 'Live' },
-        { name: 'FC Halden 26/27 Home', img: "halden-home-front.jpg", price: '$89 / $129', stock: '6 · low', stockStyle: pill('#FBE7E4', '#8A1C12'), status: 'Live' },
-        { name: 'Union Brava 1994 Home', img: "brava-1994-front.jpg", price: '$75', stock: '4 · low', stockStyle: pill('#FBE7E4', '#8A1C12'), status: 'Live' },
-        { name: 'Sporting Alvor 26/27 Goalkeeper', img: "alvor-gk-front.jpg", price: '$85 / $119', stock: '22', stockStyle: 'font-weight: 600', status: 'Draft' }
+        { name: 'Liverpool Black &amp; Maroon', img: 'lfc-front.jpg', price: '$89 / $129', stock: '64', stockStyle: 'font-weight: 600', status: 'Live' },
+        { name: 'FC Barcelona Home', img: 'fcb-front.jpg', price: '$89 / $129', stock: '41', stockStyle: 'font-weight: 600', status: 'Live' },
+        { name: 'Bangladesh Home', img: 'bd-home-front.jpg', price: '$89 / $129', stock: '6 · low', stockStyle: pill('#FBE7E4', '#8A1C12'), status: 'Live' },
+        { name: 'Argentina 2014 Home', img: 'arg14-front.jpg', price: '$75', stock: '4 · low', stockStyle: pill('#FBE7E4', '#8A1C12'), status: 'Live' },
+        { name: 'Argentina × Messi Green Edition', img: 'arg-green-front.jpg', price: '$85 / $119', stock: '22', stockStyle: 'font-weight: 600', status: 'Draft' }
       ].map((p) => ({ ...p, action: isAdmin ? 'Edit' : 'View only' })),
       reviews: reviewsData.map((r) => ({ ...r, status: s.reviews[r.id], statusStyle: RSTYLE[s.reviews[r.id]], actionable: canModerate && s.reviews[r.id] === 'Pending', approve: setReview(r.id, 'Approved'), hide: setReview(r.id, 'Hidden') })),
       refundStatus: { pending: 'Waiting for approval', approved: 'Approved · refund sent', rejected: 'Rejected' }[s.refund],
