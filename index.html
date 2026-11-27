@@ -40,6 +40,18 @@ a{color:#111}a:hover{color:#5E5E5E}
 .chk{display:flex;align-items:center;gap:10px;font-size:14px;min-height:32px;cursor:pointer}
 .chk input{width:18px;height:18px;accent-color:#111;margin:0}
 </style>
+<style id="css-player-edition" media="not all">
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:#111}a:hover{color:#5E5E5E}
+.navlink{text-decoration:none;color:#111}
+.navlink:hover{color:#111;text-decoration:underline;text-underline-offset:6px}
+.pcard{text-decoration:none;color:#111}
+.pcard .alt{opacity:0;transition:opacity .3s ease}
+.pcard:hover .alt{opacity:1}
+.pcard:hover .ptitle{text-decoration:underline;text-underline-offset:3px}
+.tile img{transition:transform .5s ease}
+.tile:hover img{transform:scale(1.04)}
+</style>
 <style id="css-product" media="not all">
 body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#fff;-webkit-font-smoothing:antialiased}
 a{color:#111}a:hover{color:#5E5E5E}
@@ -106,7 +118,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 500">
 <a class="navlink" href="#shop">New Season</a>
 <a class="navlink" href="#shop">Clubs</a>
-<a class="navlink" href="#shop">Player Issue</a>
+<a class="navlink" href="#player-edition">Player Edition</a>
 <a class="navlink" href="#shop">Retro</a>
 <a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
@@ -130,7 +142,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; position: relative; z-index: 2; margin-top: 64px">
 <div style="max-width: 440px">
 <h1 style="margin: 0 0 14px; font-size: 44px; line-height: 1.02; letter-spacing: -0.035em; font-weight: 700">The new season starts on your back.</h1>
-<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.5; color: #3D3D3D">Authentic player issue and fan jerseys from clubs around the world. Personalised, packed and shipped to your door.</p>
+<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.5; color: #3D3D3D">Authentic player edition and fan jerseys from clubs around the world. Personalised, packed and shipped to your door.</p>
 <div style="display: flex; gap: 12px; flex-wrap: wrap">
 <a href="#shop" style="background: #111111; color: #FFFFFF; text-decoration: none; padding: 15px 26px; font-size: 14px; font-weight: 600; border-radius: 999px">Shop new season</a>
 <a href="#product" style="background: transparent; color: #111111; text-decoration: none; padding: 14px 25px; font-size: 14px; font-weight: 600; border-radius: 999px; border: 1px solid #111111">Personalise a kit</a>
@@ -197,11 +209,11 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: start">
 <div>
 <p style="margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E5E">Buying guide</p>
-<h2 style="margin: 0 0 16px; font-size: 40px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 700">Player Issue or Fan? Know what you're buying.</h2>
+<h2 style="margin: 0 0 16px; font-size: 40px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 700">Player Edition or Fan? Know what you're buying.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3D3D3D; max-width: 440px">Most kits come in two versions. Same design, different build. Here is the difference in one look.</p>
 </div>
 <div style="border-top: 2px solid #111111">
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em"><span></span><span>Player Issue</span><span>Fan</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em"><span></span><span>Player Edition</span><span>Fan</span></div>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E">Fit</span><span>Slim, athletic — as worn on the pitch</span><span>Regular, relaxed</span></div>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E">Fabric</span><span>Lightweight engineered mesh</span><span>Soft, breathable knit</span></div>
 <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E">Badges</span><span>Heat-pressed, flat</span><span>Embroidered, stitched</span></div>
@@ -273,7 +285,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <span style="font-weight: 800; font-size: 32px; letter-spacing: -0.045em">TIFOSO</span>
 <span style="font-size: 14px; color: #5E5E5E; line-height: 1.5; max-width: 240px">Premium football jerseys, shipped worldwide.</span>
 </div>
-<nav aria-label="Shop" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Shop</b><a class="navlink" href="#shop">New season</a><a class="navlink" href="#shop">Player issue</a><a class="navlink" href="#shop">Retro</a><a class="navlink" href="#shop">National teams</a><a class="navlink" href="#shop">Gift cards</a></nav>
+<nav aria-label="Shop" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Shop</b><a class="navlink" href="#shop">New season</a><a class="navlink" href="#player-edition">Player edition</a><a class="navlink" href="#shop">Retro</a><a class="navlink" href="#shop">National teams</a><a class="navlink" href="#shop">Gift cards</a></nav>
 <nav aria-label="Help" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Help</b><a class="navlink" href="#">Size guide</a><a class="navlink" href="#">Shipping</a><a class="navlink" href="#">Returns</a><a class="navlink" href="#">Track your order</a><a class="navlink" href="#">FAQ</a></nav>
 <nav aria-label="Company" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Company</b><a class="navlink" href="#">About TIFOSO</a><a class="navlink" href="#">Authenticity guarantee</a><a class="navlink" href="#">Contact</a><a class="navlink" href="#">Instagram</a></nav>
 </div>
@@ -299,7 +311,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 500">
 <a class="navlink" href="#shop" style="text-decoration: underline; text-underline-offset: 6px">New Season</a>
 <a class="navlink" href="#shop">Clubs</a>
-<a class="navlink" href="#shop">Player Issue</a>
+<a class="navlink" href="#player-edition">Player Edition</a>
 <a class="navlink" href="#shop">Retro</a>
 <a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
@@ -323,7 +335,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap">
 <div role="group" aria-label="Show prices for" style="display: flex; background: #ECEBE7; border-radius: 999px; padding: 4px">
 <button type="button" onClick="{{setFan}}" aria-pressed="{{fanPressed}}" style="{{fanStyle}}">Fan</button>
-<button type="button" onClick="{{setPlayer}}" aria-pressed="{{playerPressed}}" style="{{playerStyle}}">Player Issue</button>
+<button type="button" onClick="{{setPlayer}}" aria-pressed="{{playerPressed}}" style="{{playerStyle}}">Player Edition</button>
 </div>
 <label style="display: flex; align-items: center; gap: 8px; font-size: 14px">
 <span style="color: #5E5E5E">Sort</span>
@@ -419,6 +431,113 @@ a{color:#111}a:hover{color:#5E5E5E}
 
 </div>
 </template>
+<template id="tpl-player-edition" data-title="Player Edition — TIFOSO">
+
+<div style="min-width: 320px">
+
+<div style="background: #111111; color: #FFFFFF; font-size: 12px; letter-spacing: 0.02em; padding: 10px 24px; text-align: center">Free worldwide shipping on orders over $150 · 30-day returns · Name &amp; number printing on every kit</div>
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4E2DD; position: sticky; top: 0; z-index: 5">
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 32px; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="#home" style="font-weight: 800; font-size: 26px; letter-spacing: -0.045em; color: #111111; text-decoration: none">TIFOSO</a>
+<nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 500">
+<a class="navlink" href="#shop">New Season</a>
+<a class="navlink" href="#shop">Clubs</a>
+<a class="navlink" href="#player-edition" aria-current="page" style="text-decoration: underline; text-underline-offset: 6px">Player Edition</a>
+<a class="navlink" href="#shop">Retro</a>
+<a class="navlink" href="#shop">National teams</a>
+<a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
+</nav>
+<div style="display: flex; gap: 4px; align-items: center">
+<button aria-label="Search" style="width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+<button aria-label="Account" style="width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></button>
+<a href="#checkout" aria-label="Bag, 0 items" style="height: 44px; padding: 0 10px; display: flex; align-items: center; gap: 6px; text-decoration: none; color: #111111; font-size: 14px; font-weight: 500"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8"><path d="M5 8h14l-1 13H6L5 8z"></path><path d="M9 8V6a3 3 0 016 0v2"></path></svg>Bag (0)</a>
+</div>
+</div>
+</header>
+
+<section style="background: #111111; color: #FFFFFF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 72px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: center">
+<div>
+<p style="margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #BDBDBD">Player Edition</p>
+<h1 style="margin: 0 0 18px; font-size: clamp(44px, 6vw, 84px); line-height: 0.92; letter-spacing: -0.05em; font-weight: 800">Built like the<br>shirt on the pitch.</h1>
+<p style="margin: 0 0 28px; font-size: 16px; line-height: 1.55; color: #D6D6D6; max-width: 440px">The same cut, fabric and badges the players wear on match day. Slim fit, lightweight mesh and heat-pressed crests — made for collectors and match days.</p>
+<div style="display: flex; gap: 32px; flex-wrap: wrap; margin-bottom: 32px">
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 28px; letter-spacing: -0.03em">$129</b><span style="font-size: 13px; color: #BDBDBD">From</span></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 28px; letter-spacing: -0.03em">Slim</b><span style="font-size: 13px; color: #BDBDBD">Athletic fit</span></span>
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 28px; letter-spacing: -0.03em">{{count}}</b><span style="font-size: 13px; color: #BDBDBD">Kits available</span></span>
+</div>
+<a href="#player-edition" onclick="{{scrollShop}}" style="display: inline-block; background: #FFFFFF; color: #111111; text-decoration: none; padding: 15px 26px; font-size: 14px; font-weight: 600; border-radius: 999px">Shop Player Edition</a>
+</div>
+<div style="display: flex; justify-content: center">
+<div style="position: relative; width: min(440px, 100%); aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden; background: #ECEBE7">
+<img src="lfc-detail.jpg" alt="Close-up of the Liverpool Player Edition jersey fabric and crest" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+</div>
+</div>
+</div>
+</section>
+
+<section id="pe-shop" style="max-width: 1360px; margin: 0 auto; padding: 72px 32px 40px; scroll-margin-top: 80px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 28px">
+<h2 style="margin: 0; font-size: 36px; letter-spacing: -0.03em; font-weight: 700">Shop Player Edition</h2>
+<a href="#shop" style="font-size: 14px; font-weight: 600">View all jerseys</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 44%), 1fr)); gap: 32px 16px">
+<sc-for list="{{items}}" as="p" hint-placeholder-count="8">
+<a class="pcard" href="#product" style="display: flex; flex-direction: column; gap: 14px">
+<span style="position: relative; display: block; background: #ECEBE7; border-radius: 4px; aspect-ratio: 4 / 5; overflow: hidden">
+<img src="{{p.front}}" alt="{{p.title}}, front" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<img class="alt" src="{{p.back}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #ECEBE7">
+<span style="position: absolute; top: 12px; left: 12px; background: #111111; color: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 5px 8px; border-radius: 3px">Player Edition</span>
+</span>
+<span style="display: flex; flex-direction: column; gap: 4px">
+<span class="ptitle" style="font-size: 15px; font-weight: 600; line-height: 1.3">{{p.title}}</span>
+<span style="font-size: 14px; color: #4A4A4A">$129</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="max-width: 1360px; margin: 0 auto; padding: 72px 32px 88px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: start">
+<div>
+<p style="margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E5E">Fit &amp; build</p>
+<h2 style="margin: 0 0 16px; font-size: 40px; line-height: 1.05; letter-spacing: -0.035em; font-weight: 700">Player Edition or Fan?</h2>
+<p style="margin: 0 0 20px; font-size: 16px; line-height: 1.55; color: #3D3D3D; max-width: 440px">Same design, different build. Player Edition runs slim — if you are between sizes, or prefer a relaxed fit, size up.</p>
+<a href="#" style="font-size: 14px; font-weight: 600">Open size guide</a>
+</div>
+<div style="border-top: 2px solid #111111">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em"><span></span><span>Player Edition</span><span>Fan</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E; font-weight: 400">Fit</span><span>Slim, athletic — as worn on the pitch</span><span>Regular, relaxed</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E; font-weight: 400">Fabric</span><span>Lightweight engineered mesh</span><span>Soft, breathable knit</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E; font-weight: 400">Badges</span><span>Heat-pressed, flat</span><span>Embroidered, stitched</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px"><span style="color: #5E5E5E; font-weight: 400">Best for</span><span>Match day, collectors</span><span>Everyday wear</span></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1.3fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid #E4E2DD; font-size: 15px; font-weight: 700"><span style="color: #5E5E5E; font-weight: 400">From</span><span>$129</span><span>$89</span></div>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E4E2DD">
+<div style="max-width: 1360px; margin: 0 auto; padding: 64px 32px 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-weight: 800; font-size: 32px; letter-spacing: -0.045em">TIFOSO</span>
+<span style="font-size: 14px; color: #5E5E5E; line-height: 1.5; max-width: 240px">Premium football jerseys, shipped worldwide.</span>
+</div>
+<nav aria-label="Shop" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Shop</b><a class="navlink" href="#shop">New season</a><a class="navlink" href="#player-edition">Player edition</a><a class="navlink" href="#shop">Retro</a><a class="navlink" href="#shop">National teams</a><a class="navlink" href="#shop">Gift cards</a></nav>
+<nav aria-label="Help" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Help</b><a class="navlink" href="#">Size guide</a><a class="navlink" href="#">Shipping</a><a class="navlink" href="#">Returns</a><a class="navlink" href="#">Track your order</a><a class="navlink" href="#">FAQ</a></nav>
+<nav aria-label="Company" style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><b style="font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px">Company</b><a class="navlink" href="#">About TIFOSO</a><a class="navlink" href="#">Authenticity guarantee</a><a class="navlink" href="#">Contact</a><a class="navlink" href="#">Instagram</a></nav>
+</div>
+<div style="margin-top: 56px; padding-top: 24px; border-top: 1px solid #E4E2DD; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 13px; color: #5E5E5E">
+<span>© 2026 TIFOSO · Privacy · Terms</span>
+<span style="display: flex; gap: 6px; flex-wrap: wrap"><span style="border: 1px solid #E4E2DD; border-radius: 4px; padding: 4px 8px">Visa</span><span style="border: 1px solid #E4E2DD; border-radius: 4px; padding: 4px 8px">Mastercard</span><span style="border: 1px solid #E4E2DD; border-radius: 4px; padding: 4px 8px">PayPal</span><span style="border: 1px solid #E4E2DD; border-radius: 4px; padding: 4px 8px">Apple Pay</span><span style="border: 1px solid #E4E2DD; border-radius: 4px; padding: 4px 8px">bKash</span></span>
+<span>Ship to: Bangladesh · BDT ৳</span>
+</div>
+</div>
+</footer>
+</div>
+</template>
 <template id="tpl-product" data-title="Estrela Norte 26/27 Home Jersey — TIFOSO">
 
 <div style="min-width: 320px">
@@ -431,7 +550,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 500">
 <a class="navlink" href="#shop">New Season</a>
 <a class="navlink" href="#shop">Clubs</a>
-<a class="navlink" href="#shop">Player Issue</a>
+<a class="navlink" href="#player-edition">Player Edition</a>
 <a class="navlink" href="#shop">Retro</a>
 <a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
@@ -721,7 +840,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <h2 style="margin: 0; font-size: 20px; letter-spacing: -0.02em">Order summary</h2>
 <div style="display: flex; gap: 14px">
 <span style="position: relative; flex: none"><img src="lfc-front.jpg" alt="" style="width: 76px; height: 92px; object-fit: contain; background: #FFFFFF; border-radius: 4px; padding: 6px; box-sizing: border-box"><span style="position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 12px; display: flex; align-items: center; justify-content: center">1</span></span>
-<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Liverpool Black &amp; Maroon Jersey</b><span style="color: #4A4A4A">Player Issue · Size M</span><span style="color: #4A4A4A">Print: SILVA 9 (+$15)</span></div>
+<div style="flex: 1; font-size: 14px; display: flex; flex-direction: column; gap: 3px"><b>Liverpool Black &amp; Maroon Jersey</b><span style="color: #4A4A4A">Player Edition · Size M</span><span style="color: #4A4A4A">Print: SILVA 9 (+$15)</span></div>
 <b style="font-size: 14px">$144</b>
 </div>
 <div style="display: flex; gap: 14px">
@@ -763,7 +882,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 14px; font-weight: 500">
 <a class="navlink" href="#shop">New Season</a>
 <a class="navlink" href="#shop">Clubs</a>
-<a class="navlink" href="#shop">Player Issue</a>
+<a class="navlink" href="#player-edition">Player Edition</a>
 <a class="navlink" href="#shop">Retro</a>
 <a class="navlink" href="#shop">National teams</a>
 <a class="navlink" href="#shop" style="color: #C41E1A">Sale</a>
@@ -824,7 +943,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <button type="button" onClick="{{goWishlist}}" style="text-align: left; border: 1px solid #E4E2DD; border-radius: 6px; padding: 22px; background: #FFFFFF; font: inherit; cursor: pointer"><b style="display: block; font-size: 16px; margin-bottom: 6px">Wishlist</b><span style="font-size: 14px; color: #4A4A4A">3 saved jerseys</span></button>
 </div>
 <div style="background: #ECEBE7; border-radius: 6px; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px">
-<span><b>Your saved size: M (Fan) · S (Player Issue).</b> We'll pre-select it on every jersey.</span>
+<span><b>Your saved size: M (Fan) · S (Player Edition).</b> We'll pre-select it on every jersey.</span>
 <button type="button" onClick="{{goSettings}}" style="border: 0; background: transparent; font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer">Edit</button>
 </div>
 </div>
@@ -914,7 +1033,7 @@ a{color:#111}a:hover{color:#5E5E5E}
 <label class="lbl">Email<input class="field" type="email" value="arif@example.com"></label>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
 <label class="lbl">Fan size<select class="field"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select></label>
-<label class="lbl">Player Issue size<select class="field"><option selected>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+<label class="lbl">Player Edition size<select class="field"><option selected>S</option><option>M</option><option>L</option><option>XL</option></select></label>
 </div>
 <label style="display: flex; gap: 12px; align-items: center; font-size: 14px; min-height: 44px"><input type="checkbox" checked="{{ true }}" style="width: 20px; height: 20px; accent-color: #111111; margin: 0">Email me about new drops and restocks</label>
 <label style="display: flex; gap: 12px; align-items: center; font-size: 14px; min-height: 44px"><input type="checkbox" style="width: 20px; height: 20px; accent-color: #111111; margin: 0">Turn on two-factor sign-in (recommended)</label>
@@ -1333,16 +1452,16 @@ class Component extends DCLogic {
         { title: 'Retro', sub: 'AC Milan 2006/07, Argentina 2014', img: 'acm06-front.jpg' }
       ],
       arrivals: [
-        { title: 'Liverpool Black & Maroon Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'lfc-front.jpg', back: 'lfc-back.jpg' },
-        { title: 'Real Madrid Teal Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'rm-teal-front.jpg', back: 'rm-teal-detail.jpg' },
-        { title: 'Paris Saint-Germain Home Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'psg-front.jpg', back: 'psg-front.jpg' },
-        { title: 'Arsenal Navy Jersey', price: 'Fan $89 · Player Issue $129', tag: 'New', front: 'afc-front.jpg', back: 'afc-front.jpg' }
+        { title: 'Liverpool Black & Maroon Jersey', price: 'Fan $89 · Player Edition $129', tag: 'New', front: 'lfc-front.jpg', back: 'lfc-back.jpg' },
+        { title: 'Real Madrid Teal Jersey', price: 'Fan $89 · Player Edition $129', tag: 'New', front: 'rm-teal-front.jpg', back: 'rm-teal-detail.jpg' },
+        { title: 'Paris Saint-Germain Home Jersey', price: 'Fan $89 · Player Edition $129', tag: 'New', front: 'psg-front.jpg', back: 'psg-front.jpg' },
+        { title: 'Arsenal Navy Jersey', price: 'Fan $89 · Player Edition $129', tag: 'New', front: 'afc-front.jpg', back: 'afc-front.jpg' }
       ],
       retro: [
-        { title: 'Bangladesh Home Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Issue $129', front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg' },
-        { title: 'Bangladesh Away Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Issue $129', front: 'bd-away-front.jpg', back: 'bd-away-detail.jpg' },
+        { title: 'Bangladesh Home Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Edition $129', front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg' },
+        { title: 'Bangladesh Away Jersey', tag: 'Bangladesh', price: 'Fan $89 · Player Edition $129', front: 'bd-away-front.jpg', back: 'bd-away-detail.jpg' },
         { title: 'Argentina 2014 World Cup Home Jersey', tag: 'Retro', price: '$75', front: 'arg14-front.jpg', back: 'arg14-back.jpg' },
-        { title: 'Argentina × Messi Sky Blue Edition', tag: 'Argentina', price: 'Fan $89 · Player Issue $129', front: 'arg-sky-front.jpg', back: 'arg-sky-back.jpg' }
+        { title: 'Argentina × Messi Sky Blue Edition', tag: 'Argentina', price: 'Fan $89 · Player Edition $129', front: 'arg-sky-front.jpg', back: 'arg-sky-back.jpg' }
       ]
     };
   }
@@ -1386,7 +1505,7 @@ class Component extends DCLogic {
       return { ...p, price, coll,
         title: p.title,
         tag: p.retro ? 'Retro' : (p.order <= 4 ? 'New' : p.kit),
-        version: p.retro ? 'Classic fit' : (player ? 'Player Issue · Slim fit' : 'Fan · Regular fit'),
+        version: p.retro ? 'Classic fit' : (player ? 'Player Edition · Slim fit' : 'Fan · Regular fit'),
         priceLabel: '$' + price };
     });
     const toggleIn = (key, val) => () => {
@@ -1435,6 +1554,25 @@ class Component extends DCLogic {
 }
 
 return Component; };
+PAGE_CODE["player-edition"] = function (DCLogic) {
+
+class Component extends DCLogic {
+  renderVals() {
+    const items = [
+        { title: 'Liverpool Black & Maroon Jersey', front: 'lfc-front.jpg', back: 'lfc-back.jpg' },
+        { title: 'Real Madrid Teal Jersey', front: 'rm-teal-front.jpg', back: 'rm-teal-detail.jpg' },
+        { title: 'FC Barcelona Home Jersey', front: 'fcb-front.jpg', back: 'fcb-back.jpg' },
+        { title: 'Paris Saint-Germain Home Jersey', front: 'psg-front.jpg', back: 'psg-front.jpg' },
+        { title: 'Manchester City Home Jersey', front: 'mcfc-front.jpg', back: 'mcfc-front.jpg' },
+        { title: 'Arsenal Navy Jersey', front: 'afc-front.jpg', back: 'afc-front.jpg' },
+        { title: 'Bangladesh Home Jersey', front: 'bd-home-front.jpg', back: 'bd-home-detail.jpg' },
+        { title: 'Argentina × Messi Sky Blue Edition', front: 'arg-sky-front.jpg', back: 'arg-sky-back.jpg' }
+    ];
+    return { items, count: items.length, scrollShop: (e) => { e.preventDefault(); const el = document.getElementById('pe-shop'); if (el) el.scrollIntoView({ behavior: 'smooth' }); } };
+  }
+}
+
+return Component; };
 PAGE_CODE["product"] = function (DCLogic) {
 
 class Component extends DCLogic {
@@ -1469,7 +1607,7 @@ class Component extends DCLogic {
       { id: 'ship', title: 'Delivery & returns', body: 'Free tracked shipping on orders over $150. Standard delivery takes 5–9 business days worldwide.\nNot right? Return unworn, non-personalised items within 30 days.' }
     ];
     return {
-      badge: player ? 'Player Issue' : 'New in',
+      badge: player ? 'Player Edition' : 'New in',
       thumbs: views.map((v) => ({ ...v, on: s.view === v.id, pick: () => this.setState({ view: v.id }),
         style: 'width: 84px; height: 92px; padding: 6px; background: #ECEBE7; border-radius: 4px; cursor: pointer; overflow: hidden; box-sizing: border-box; border: ' + (s.view === v.id ? '2px solid #111111' : '2px solid transparent') })),
       mainImg: imgFor[s.view],
@@ -1481,7 +1619,7 @@ class Component extends DCLogic {
       priceLabel: '$' + total + (s.personalise ? '  (incl. $15 print)' : ''),
       versions: [
         { id: 'fan', label: 'Fan', sub: 'Regular fit · $89' },
-        { id: 'player', label: 'Player Issue', sub: 'Slim fit · $129' }
+        { id: 'player', label: 'Player Edition', sub: 'Slim fit · $129' }
       ].map((v) => ({ ...v, on: s.version === v.id, pick: () => this.setState({ version: v.id }),
         style: 'text-align: left; padding: 14px 16px; border-radius: 6px; cursor: pointer; font: inherit; ' + (s.version === v.id ? 'border: 2px solid #111111; background: #FFFFFF; color: #111111' : 'border: 1px solid #D9D7D2; background: #FFFFFF; color: #111111; padding: 15px 17px') })),
       sizeChosen: s.size ? ': ' + s.size : '',
@@ -1495,7 +1633,7 @@ class Component extends DCLogic {
             : on ? 'background: #111111; color: #FFFFFF; border: 1px solid #111111; cursor: pointer' : 'background: #FFFFFF; color: #111111; border: 1px solid #D9D7D2; cursor: pointer') };
       }),
       sizeError: s.sizeError,
-      fitNote: player ? 'Player Issue runs slim. Between sizes? Size up.' : 'True to size. XXL is sold out — restocking soon.',
+      fitNote: player ? 'Player Edition runs slim. Between sizes? Size up.' : 'True to size. XXL is sold out — restocking soon.',
       personalise: s.personalise,
       togglePersonalise: () => this.setState({ personalise: !s.personalise, view: !s.personalise ? 'back' : 'front' }),
       name: s.name,
@@ -1517,7 +1655,7 @@ class Component extends DCLogic {
       bagLabel: 'Bag (' + s.inBag + ')',
       bagAria: 'Bag, ' + s.inBag + ' items',
       size: s.size || '—',
-      bagVersion: player ? 'Player Issue' : 'Fan',
+      bagVersion: player ? 'Player Edition' : 'Fan',
       bagPrint: s.personalise ? 'Print: ' + (s.name || '—') + ' ' + (s.number || '') + ' (+$15)' : 'No personalisation',
       bagTotal: '$' + total + '.00',
       freeShipNote: total >= 150 ? 'You have free worldwide shipping.' : 'Add $' + (150 - total) + ' more for free worldwide shipping.'
@@ -1672,7 +1810,7 @@ class Component extends DCLogic {
     const KPI_BY_ROLE = { admin: ['revenue', 'toShip', 'reviews', 'refunds'], moderator: ['toShip', 'reviews'], accountant: ['revenue', 'refunds', 'net'], auditor: ['revenue', 'refunds', 'log', 'lowStock'] };
     const reviewsData = [
       { id: 'r1', product: 'Liverpool Black &amp; Maroon', author: 'Lena S.', title: 'Fits true to size', body: 'Ordered M in the Fan version. Fit is relaxed and the embroidery is clean.', flagged: false },
-      { id: 'r2', product: 'FC Barcelona Home', author: 'Omar F.', title: 'Player Issue runs small', body: 'Size up if you are between sizes. Fabric is very light.', flagged: false },
+      { id: 'r2', product: 'FC Barcelona Home', author: 'Omar F.', title: 'Player Edition runs small', body: 'Size up if you are between sizes. Fabric is very light.', flagged: false },
       { id: 'r3', product: 'Argentina 2014 Home', author: 'anon_buyer', title: 'Cheaper elsewhere', body: 'Get it cheaper at [external link removed].', flagged: true }
     ];
     const canModerate = isAdmin || s.role === 'moderator';
